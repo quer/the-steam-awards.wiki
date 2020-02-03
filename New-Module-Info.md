@@ -28,3 +28,4 @@ is a object that have :
 * `accountPretty`: is a string that prints '{steamid} - {loginUserName}:'
 
 ### callback
+when the module is all done, just call this, and it will go to the next module, or account
