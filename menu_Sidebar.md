@@ -5,7 +5,13 @@
 
 **[FAQ](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
 
-**[Setting up (start here)](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+**[Setting up](https://github.com/quer/the-steam-awards/wiki/Setting-up#setting-up)**
+* **[set up accounts](https://github.com/quer/the-steam-awards/wiki/Setting-up#set-up-accounts)**
+* **[Account whit 2fa](https://github.com/quer/the-steam-awards/wiki/Setting-up#account-whit-2fa)**
+* **[Account whit mail code](https://github.com/quer/the-steam-awards/wiki/Setting-up#account-whit-mail-code)**
+* **[From Line Format](https://github.com/quer/the-steam-awards/wiki/Setting-up#from-line-format)**
+* **[Other object keys](https://github.com/quer/the-steam-awards/wiki/Setting-up#other-object-keys)**
+* **[Running mode](https://github.com/quer/the-steam-awards/wiki/Setting-up#running-mode)**
 
 **[Logging](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
 
