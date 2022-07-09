@@ -95,7 +95,7 @@ Example:
 ```js
 var list = [
     { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", Comment: "test" }, 
-    { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", Comment: "test2" }, 
+    { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", Comment: "test2" } 
 ];
 ```
 This will add 2 comment to the samme Announcements ( https://steamcommunity.com/groups/NewSteamCommunityBeta/announcements/detail/1819725374765963648 )
@@ -120,10 +120,10 @@ Example:
 ```js
 var list = [
     { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", gidcomment: "5161702937823816757" },
-    { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", gidcomment: "5161702937823816004" },
+    { GroupID: "103582791433470748", AnnouncementsId: "1819725374765963648", gidcomment: "5161702937823816004" }
 ];
 ```
-This will delete 2 comment on the samme Announcements ( https://steamcommunity.com/groups/NewSteamCommunityBeta/announcements/detail/1819725374765963648 )
+This will delete 2 comment on the same Announcements ( https://steamcommunity.com/groups/NewSteamCommunityBeta/announcements/detail/1819725374765963648 )
 
 ## Announcement Rate
 To Rate a announcement, you have to use the module `Group_Announcement_Rate`. 

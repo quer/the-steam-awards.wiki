@@ -54,7 +54,7 @@
 
 **[Guide](https://github.com/quer/the-steam-awards/wiki/Guide#guide)**
 * **[View](https://github.com/quer/the-steam-awards/wiki/Guide#view)**
-* **[Like](https://github.com/quer/the-steam-awards/wiki/Guide#like)**
+* **[Rate](https://github.com/quer/the-steam-awards/wiki/Guide#rate)**
 * **[Favorit](https://github.com/quer/the-steam-awards/wiki/Guide#favorit)**
 * **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Guide#comment)**
