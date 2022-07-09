@@ -5,7 +5,7 @@
 
 **[FAQ](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
 
-**[Setting up](https://github.com/quer/the-steam-awards/wiki/Setting-up#setting-up)**
+**[Setting up (partially done)](https://github.com/quer/the-steam-awards/wiki/Setting-up#setting-up)**
 * **[set up accounts](https://github.com/quer/the-steam-awards/wiki/Setting-up#set-up-accounts)**
 * **[Running mode](https://github.com/quer/the-steam-awards/wiki/Setting-up#running-mode)**
 
@@ -32,7 +32,7 @@
 * **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Profile-page#give-awaredrewards)**
 * **[Create badge](https://github.com/quer/the-steam-awards/wiki/Profile-page#create-badge)**
 
-**[Group](https://github.com/quer/the-steam-awards/wiki/Group#group)**
+**[Group (done)](https://github.com/quer/the-steam-awards/wiki/Group#group)**
 * **[Join](https://github.com/quer/the-steam-awards/wiki/Group#join)**
 * **[Leave](https://github.com/quer/the-steam-awards/wiki/Group#leave)**
 * **[Leave All](https://github.com/quer/the-steam-awards/wiki/Group#leave-all)**
@@ -52,11 +52,11 @@
 * **[Game Recommend](https://github.com/quer/the-steam-awards/wiki/App-store#game-recommend)**
 * **[ActivateFreeGame](https://github.com/quer/the-steam-awards/wiki/App-store#activatefreegame)**
 
-**[Guide](https://github.com/quer/the-steam-awards/wiki/Guide#guide)**
+**[Guide (done)](https://github.com/quer/the-steam-awards/wiki/Guide#guide)**
 * **[View](https://github.com/quer/the-steam-awards/wiki/Guide#view)**
 * **[Rate](https://github.com/quer/the-steam-awards/wiki/Guide#rate)**
 * **[Favorit](https://github.com/quer/the-steam-awards/wiki/Guide#favorit)**
-* **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
+* **[Give Awared/Rewards (not done)](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Guide#comment)**
 
 **[Review](https://github.com/quer/the-steam-awards/wiki/Review#review)**
