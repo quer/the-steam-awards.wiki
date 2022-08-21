@@ -59,9 +59,11 @@
 * **[Give Awared/Rewards (not done)](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Guide#comment)**
 
-**[Review](https://github.com/quer/the-steam-awards/wiki/Review#review)**
+**[Review (done)](https://github.com/quer/the-steam-awards/wiki/Review#review)**
+* **[Add review](https://github.com/quer/the-steam-awards/wiki/Review#Addreview)**
+* **[Remove review](https://github.com/quer/the-steam-awards/wiki/Review#Removereview)**
 * **[Vote](https://github.com/quer/the-steam-awards/wiki/Review#vote)**
-* **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Review#give-awaredrewards)**
+* **[Give Awared/Rewards (not done)](https://github.com/quer/the-steam-awards/wiki/Review#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Review#comment)**
 
 **[Screenshots/Artwork/Video](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#screenshotsartworkvideo)**
