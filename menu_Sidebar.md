@@ -40,17 +40,20 @@
 * **[Announcement Comment Delete](https://github.com/quer/the-steam-awards/wiki/Group#announcement-comment-delete)**
 * **[Announcement Rate](https://github.com/quer/the-steam-awards/wiki/Group#announcement-rate)**
 
-**[App store (done)](https://github.com/quer/the-steam-awards/wiki/App-store#app-store)**
-* **[Follow Games](https://github.com/quer/the-steam-awards/wiki/App-store#follow-games)**
-* **[Unfollow Games](https://github.com/quer/the-steam-awards/wiki/App-store#unfollow-games)**
-* **[Follow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#follow-curators)**
-* **[UnFollow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#unfollow-curators)**
-* **[Add game to WishList](https://github.com/quer/the-steam-awards/wiki/App-store#add-game-to-wishlist)**
-* **[Remove all game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#remove-all-game-from-wishlist)**
-* **[Run queue](https://github.com/quer/the-steam-awards/wiki/App-store#run-queue)**
-* **[Evaluating Game Review](https://github.com/quer/the-steam-awards/wiki/App-store#evaluating-game-review)**
-* **[Game Recommend](https://github.com/quer/the-steam-awards/wiki/App-store#game-recommend)**
-* **[ActivateFreeGame](https://github.com/quer/the-steam-awards/wiki/App-store#activatefreegame)**
+**[App store (done)](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#app-store)**
+* **[Follow Games](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#follow-games)**
+* **[Unfollow Games](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#unfollow-games)**
+* **[Follow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#follow-curators)**
+* **[UnFollow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#unfollow-curators)**
+* **[Add game to WishList](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#add-game-to-wishlist)**
+* **[Remove game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#remove-game-from-wishlist)**
+* **[Remove all game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#remove-all-game-from-wishlist)**
+* **[Run queue](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#run-queue)**
+* **[Evaluating Game Review](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#evaluating-game-review)**
+* **[Evaluating Game Comment](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#evaluating-game-comment)**
+* **[Game Recommend Add](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#game-recommend-add)**
+* **[Game Recommend Remove](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#game-recommend-remove)**
+* **[ActivateFreeGame](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#activatefreegame)**
 
 **[Guide (done)](https://github.com/quer/the-steam-awards/wiki/Guide#guide)**
 * **[View](https://github.com/quer/the-steam-awards/wiki/Guide#view)**
