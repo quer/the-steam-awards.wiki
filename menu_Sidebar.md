@@ -1,15 +1,15 @@
 # Base
-**[Home](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+**[Home](https://github.com/quer/the-steam-awards/wiki/Home)**
 
-**[Configuration](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+**[Configuration](https://github.com/quer/the-steam-awards/wiki/Configuration)**
+* **[Logging](https://github.com/quer/the-steam-awards/wiki/Configuration#logging)**
 
-**[FAQ](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+**[FAQ](https://github.com/quer/the-steam-awards/wiki/FAQ)**
 
-**[Setting up (partially done)](https://github.com/quer/the-steam-awards/wiki/Setting-up#setting-up)**
+**[Setting up (partially done)](https://github.com/quer/the-steam-awards/wiki/Setting-up)**
 * **[set up accounts](https://github.com/quer/the-steam-awards/wiki/Setting-up#set-up-accounts)**
 * **[Running mode](https://github.com/quer/the-steam-awards/wiki/Setting-up#running-mode)**
 
-**[Logging](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
 
 # Developers
 **[New Module Info](https://github.com/quer/the-steam-awards/wiki/New-Module-Info)**
