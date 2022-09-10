@@ -40,7 +40,7 @@
 * **[Announcement Comment Delete](https://github.com/quer/the-steam-awards/wiki/Group#announcement-comment-delete)**
 * **[Announcement Rate](https://github.com/quer/the-steam-awards/wiki/Group#announcement-rate)**
 
-**[App store](https://github.com/quer/the-steam-awards/wiki/App-store#app-store)**
+**[App store (done)](https://github.com/quer/the-steam-awards/wiki/App-store#app-store)**
 * **[Follow Games](https://github.com/quer/the-steam-awards/wiki/App-store#follow-games)**
 * **[Unfollow Games](https://github.com/quer/the-steam-awards/wiki/App-store#unfollow-games)**
 * **[Follow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#follow-curators)**
