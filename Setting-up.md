@@ -115,6 +115,24 @@ module.exports = config;
 ```
 Then just run the project. Now it shoud login, and run that module. Now there shoud be a file in the `sentrys` folder, whit the account name. That means that you, shoud be able to just run this account agirn, whit out having to get the code from the mail agirn. You can also remove the  `mailAuth` proppery. it doent have to be there any more. 
 
+### Account whit parental control
+What parental control you have to enter a PIN, to account the hole account. There is build way, to use the pin.
+If a account is using parental control, you will need the `Pin` to be able to access the hole account.
+
+Then you just have to set the `PIN` on the config account, then it shoud be able to just run the project. 
+
+Example:
+```js
+var config = [];
+config.push({
+	steam_user: "**",
+	steam_pass: "**",
+	PIN: "parental PIN!"
+});
+module.exports = config;
+```
+
+
 ### From Line Format
 If you have used a other system, where you have all the accounts in a line format, like `username:password:sharedsecret`
 There made a convert that can use used, to create the config.js from that file. 
