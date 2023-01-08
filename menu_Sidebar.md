@@ -2,6 +2,9 @@
 **[Home](https://github.com/quer/the-steam-awards/wiki/Home)**
 
 **[Configuration](https://github.com/quer/the-steam-awards/wiki/Configuration)**
+* **[Config](https://github.com/quer/the-steam-awards/wiki/Configuration#config)**
+* **[Running Mode](https://github.com/quer/the-steam-awards/wiki/Configuration#running-mode)**
+* **[Request](https://github.com/quer/the-steam-awards/wiki/Configuration#request)**
 * **[Logging](https://github.com/quer/the-steam-awards/wiki/Configuration#logging)**
 
 **[FAQ](https://github.com/quer/the-steam-awards/wiki/FAQ)**
@@ -17,6 +20,8 @@
 **[Create a module](https://github.com/quer/the-steam-awards/wiki/Create-a-module)**
 
 # Modules - guides
+**[Events](https://github.com/quer/the-steam-awards/wiki/Events)**
+
 **[Profile - settings](https://github.com/quer/the-steam-awards/wiki/Profile-settings)**
 * **[Chance profile settings](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-settings)**
 * **[Chance setting on the general edit page (Edit Profile)](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
@@ -74,4 +79,4 @@
 * **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#comment)**
 
-**[Discussions ( Forum )](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+**[Discussions ( Forum )](https://github.com/quer/the-steam-awards/wiki/Discussions)**
