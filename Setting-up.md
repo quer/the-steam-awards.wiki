@@ -1,6 +1,17 @@
 # Setting up
 Here is a step by step, how to get starting whit the setup.
 
+## Quick start guide
+Just run `npm install` in the root folder. ( make sure to not use the audit fix, it will break everything )
+
+Add your account(s) into the `config.js` file.
+
+Edit `main.js`, by setting up the modules to run in order.
+And how the settings should be.
+
+And if needed change the module file.
+
+And then run `node main`
 
 ## set up accounts
 To set up account you just have to add each account to the `config list` in the `config.js` file. 
