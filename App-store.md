@@ -95,7 +95,7 @@ in the list, you add all the `Appid`, that shoud be added to the WishList
 Example:
 
 ```js
-var CuratorIds = [
+var AppList = [
     730,
     550
 ]
