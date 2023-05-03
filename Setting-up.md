@@ -162,6 +162,7 @@ Read more in the settings wiki
 There is a few ways to run this.
  * RunAllBots - `core.RunAllBots(modules)` - will run all account in `config.js`
  * RunIndexSpecificBot - `core.RunIndexSpecificBot([0, 1], modules)` - will run the specifig index in the `config.js` only
+ * RunAllButIndexSpecificBot - `core.RunAllButIndexSpecificBot([0, 1], modules)` - will run all but the specifig index in the `config.js`
  * DoRunBots - `core.DoRunBots(auths, modules)` - will run the given accounts in the auths list. ( Ignoring the `config.js` )
 
 
