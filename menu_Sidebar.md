@@ -24,20 +24,20 @@
 
 **[Profile - settings](https://github.com/quer/the-steam-awards/wiki/Profile-settings)**
 * **[Chance profile settings](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-settings)**
-* **[Chance setting on the general edit page (Edit Profile)](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Chance mini profile](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Chance profile theme](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Chance profile favorite badge](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Chance profile favorite group](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Clear profile name alias](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
-* **[Chance profile image](https://github.com/quer/the-steam-awards/wiki/Like-Guide)**
+* **[Chance setting on the general edit page (Edit Profile)](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-setting-on-the-general-edit-page-edit-profile)**
+* **[Chance mini profile](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-mini-profile)**
+* **[Chance profile theme](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-theme)**
+* **[Chance profile favorite badge](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-favorite-badge)**
+* **[Chance profile favorite group](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-favorite-group)**
+* **[Clear profile name alias](https://github.com/quer/the-steam-awards/wiki/Profile-settings#clear-profile-name-alias)**
+* **[Chance profile image](https://github.com/quer/the-steam-awards/wiki/Profile-settings#chance-profile-image)**
 
-**[Profile - page](https://github.com/quer/the-steam-awards/wiki/Profile-page#profile---page)**
+**[Profile - page](https://github.com/quer/the-steam-awards/wiki/Profile-page)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Profile-page#comment)**
 * **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Profile-page#give-awaredrewards)**
 * **[Create badge](https://github.com/quer/the-steam-awards/wiki/Profile-page#create-badge)**
 
-**[Group (done)](https://github.com/quer/the-steam-awards/wiki/Group#group)**
+**[Group](https://github.com/quer/the-steam-awards/wiki/Group)**
 * **[Join](https://github.com/quer/the-steam-awards/wiki/Group#join)**
 * **[Leave](https://github.com/quer/the-steam-awards/wiki/Group#leave)**
 * **[Leave All](https://github.com/quer/the-steam-awards/wiki/Group#leave-all)**
@@ -45,38 +45,38 @@
 * **[Announcement Comment Delete](https://github.com/quer/the-steam-awards/wiki/Group#announcement-comment-delete)**
 * **[Announcement Rate](https://github.com/quer/the-steam-awards/wiki/Group#announcement-rate)**
 
-**[App store (done)](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#app-store)**
-* **[Follow Games](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#follow-games)**
-* **[Unfollow Games](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#unfollow-games)**
-* **[Follow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#follow-curators)**
-* **[UnFollow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#unfollow-curators)**
-* **[Add game to WishList](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#add-game-to-wishlist)**
-* **[Remove game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#remove-game-from-wishlist)**
-* **[Remove all game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#remove-all-game-from-wishlist)**
-* **[Run queue](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#run-queue)**
-* **[Evaluating Game Review](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#evaluating-game-review)**
-* **[Evaluating Game Comment](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#evaluating-game-comment)**
-* **[Game Recommend Add](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#game-recommend-add)**
-* **[Game Recommend Remove](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#game-recommend-remove)**
-* **[ActivateFreeGame](https://github.com/quer/the-steam-awards/wiki/App-store#app-store#activatefreegame)**
+**[App store](https://github.com/quer/the-steam-awards/wiki/App-store)**
+* **[Follow Games](https://github.com/quer/the-steam-awards/wiki/App-store#follow-games)**
+* **[Unfollow Games](https://github.com/quer/the-steam-awards/wiki/App-store#unfollow-games)**
+* **[Follow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#follow-curators)**
+* **[UnFollow Curators](https://github.com/quer/the-steam-awards/wiki/App-store#unfollow-curators)**
+* **[Add game to WishList](https://github.com/quer/the-steam-awards/wiki/App-store#add-game-to-wishlist)**
+* **[Remove game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#remove-game-from-wishlist)**
+* **[Remove all game from wishlist](https://github.com/quer/the-steam-awards/wiki/App-store#remove-all-game-from-wishlist)**
+* **[Run queue](https://github.com/quer/the-steam-awards/wiki/App-store#run-queue)**
+* **[Evaluating Game Review](https://github.com/quer/the-steam-awards/wiki/App-store#evaluating-game-review)**
+* **[Evaluating Game Comment](https://github.com/quer/the-steam-awards/wiki/App-store#evaluating-game-comment)**
+* **[Game Recommend Add](https://github.com/quer/the-steam-awards/wiki/App-store#game-recommend-add)**
+* **[Game Recommend Remove](https://github.com/quer/the-steam-awards/wiki/App-store#game-recommend-remove)**
+* **[ActivateFreeGame](https://github.com/quer/the-steam-awards/wiki/App-store#activatefreegame)**
 
-**[Guide (done)](https://github.com/quer/the-steam-awards/wiki/Guide#guide)**
+**[Guide](https://github.com/quer/the-steam-awards/wiki/Guide)**
 * **[View](https://github.com/quer/the-steam-awards/wiki/Guide#view)**
 * **[Rate](https://github.com/quer/the-steam-awards/wiki/Guide#rate)**
 * **[Favorit](https://github.com/quer/the-steam-awards/wiki/Guide#favorit)**
-* **[Give Awared/Rewards (not done)](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
+* **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Guide#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Guide#comment)**
 
-**[Review (done)](https://github.com/quer/the-steam-awards/wiki/Review#review)**
-* **[Add review](https://github.com/quer/the-steam-awards/wiki/Review#Addreview)**
-* **[Remove review](https://github.com/quer/the-steam-awards/wiki/Review#Removereview)**
-* **[Vote](https://github.com/quer/the-steam-awards/wiki/Review#vote)**
-* **[Give Awared/Rewards (not done)](https://github.com/quer/the-steam-awards/wiki/Review#give-awaredrewards)**
+**[Review](https://github.com/quer/the-steam-awards/wiki/Review)**
+* **[Add review](https://github.com/quer/the-steam-awards/wiki/Review#add-review)**
+* **[Remove review](https://github.com/quer/the-steam-awards/wiki/Review#remove-review)**
+* **[Rate](https://github.com/quer/the-steam-awards/wiki/Review#rate)**
+* **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Review#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Review#comment)**
 
-**[Screenshots/Artwork/Video](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#screenshotsartworkvideo)**
+**[Screenshots/Artwork/Video](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Vide)**
 * **[Vote](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#vote)**
 * **[Give Awared/Rewards](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#give-awaredrewards)**
 * **[Comment](https://github.com/quer/the-steam-awards/wiki/Screenshots-Artwork-Video#comment)**
 
-**[Discussions ( Forum )](https://github.com/quer/the-steam-awards/wiki/Discussions)**
+**[Discussions](https://github.com/quer/the-steam-awards/wiki/Discussions#discussions)**
